@@ -28,7 +28,7 @@ class BookingsController extends Controller {
         $this->data['title'] = 'Bookings';
         $this->render('bookings/index');
     }
-// app/controllers/BookingsController.php
+
 public function myAction() {
     $this->requireLogin(); // Only logged-in users
 
