@@ -46,7 +46,7 @@ class AdminController extends Controller {
         $this->data['title'] = 'Add Staff';
         $this->render('admin/add_staff');
     }
-    // app/controllers/AdminController.php
+  
 public function addMenuAction() {
     $this->requireLogin();
     if ($_SESSION['role'] !== 'admin') {
@@ -120,7 +120,7 @@ public function addMenuAction() {
         $this->render('admin/bookings');
     }
 
-    // app/controllers/AdminController.php
+ 
 
     public function approveBookingAction() {
         $this->requireLogin(); // ← ADD THIS
