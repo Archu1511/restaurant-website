@@ -48,7 +48,7 @@ class OrderController extends Controller {
     $this->data['title'] = 'My Bookings';
     $this->render('bookings/my_bookings');
 }
-    // app/controllers/OrderController.php
+ 
     public function cancelBookingAction() {
     $this->requireLogin();
     $booking_id = $_POST['booking_id'] ?? 0;
