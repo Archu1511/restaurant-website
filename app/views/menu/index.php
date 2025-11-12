@@ -54,7 +54,7 @@
                                                    style="border-radius: 12px 0 0 12px; width: 50px; font-weight: 600;">
                                             <button type="submit" class="btn btn-accent"
                                                     style="border-radius: 0 12px 12px 0; padding: 0.85rem 1rem;"
-                                                    title="Add to cart">
+                                                    title="Add to cart">ADD
                                                 <i class="fas fa-plus"></i>
                                             </button>
                                         </div>
